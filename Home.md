@@ -1,10 +1,6 @@
 # TODOs
 ## General
 * write readme
-* update engine makefile to produce static library
-	* add demo makefile to use this static library (and sort headers stuff)
-	* update root makefile to do both
-	* update gitignore files
 
 ## Features
 * slopes - potentially possible but was hard when tried. idea is to make block height depend on x/y offset into block's cell
