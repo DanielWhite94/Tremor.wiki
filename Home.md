@@ -16,6 +16,7 @@
 
 ## Optimisations
 * to speedup rendering, as we reverse back through stack, if we are soon to draw another block over the one we want to draw now, then may only have to draw say two small segments above and below where the next block will be (other cases possible)
+* need efficient way to get list of visible objects for rendering - both static and dynamic (note this happens in `Map::getObjectsInRangeFunctor`)
 
 ## Bugs
 * demo prevent walking into walls - need to identify and fix off-by-one ish error first (said error seems to exist within renderBlocks and renderTopDown)
